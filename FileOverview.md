@@ -1,14 +1,39 @@
 # File Overview
 
-I will base the following examples on level 1a DFG magnetometer data from the MMS mission. Given the file `mms2_dfg_f128_l1a_20150317_v0.7.0.cdf`, we want to query the file to see which variables, variable attributes, and global attributes it contains.
+I will base the following examples on level 1a DFG magnetometer data from the MMS mission. Given the file `mms2_dfg_f128_l1a_20150317_v0.7.0.cdf`, we want to query the file using IDL's `Help` and `Print` procedures to see which variables, variable attributes, and global attributes it contains.
 
-We start by opening the file with `MrCDF_File` and getting information about it using IDL's `Help` procedure. `MrCDF_File` returns a CDF file object that can be used to easily access data and metadata.
+* [File Info](#File-Access)
+  * Open a File
+  * File Properties
+  * File Contents
+* Variable Info
+  * Variable Properties
+  * Variable Contents
+* Attribute Info
+  * Attribute Properties
+  * Attribute Contents
+
+
+## File Access
+
+We start by opening the file with `MrCDF_File` and getting information about it using IDL's `Help` procedure.
+
+
+### Opening a File
+To open a CDF file, pass the file name into `MrCDF_File`. It open the file and parse its metadata.
 
 ```
 ;Specify the file name and create a CDF file object
 IDL> fname = 'mms2_dfg_f128_l1a_20150317_v0.7.0.cdf'
 IDL> odfg  = MrCDF_File(fname)
+```
 
+
+### File Properties
+
+To check the file's compression, encoding, majority, and the number of attributes and variables a file contains, we can use IDL's `Help` procedure:
+
+```
 ;Query the file by using Help
 IDL> help, odfg
 
@@ -23,6 +48,7 @@ FILENAME: /Users/argall/Documents/Work/Data/MMS/DFG/mms2_dfg_f128_l1a_20150317_v
   Compression:                None
 ```
 
+### File Contents
 Next, we can print out all of the metadata associated with the file using the `Print` procedure
 
 ```
