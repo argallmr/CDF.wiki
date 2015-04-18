@@ -1,2 +1,5 @@
 * [CDF Home](https://github.com/argallmr/CDF/wiki)
-  * [File Overview](https://github.com/argallmr/CDF/wiki/FileOverview)
+* [View Metadata](https://github.com/argallmr/CDF/wiki/ViewMetadata)
+  * [File Metadata](https://github.com/argallmr/CDF/wiki/FileMetadata)
+  * [Variable Metadata](https://github.com/argallmr/CDF/wiki/VariableMetadata)
+  * [Attribute Metadata](https://github.com/argallmr/CDF/wiki/AttributeMetadata)
