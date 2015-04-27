@@ -13,6 +13,7 @@ IDL> oDFG  = MrCDF_File(fname)
 
 ;Show variable attribute names
 IDL> vAttrNames = oDFG -> GetAttrNames(/SHOW, /VARIABLE_SCOPE)
+
 CATDESC
 DICT_KEY
 FIELDNAM
@@ -37,6 +38,7 @@ The second way uses the `getVarAttrNames` function method to retrieve the variab
 
 ```
 IDL> vAttrNames = oDFG -> GetVarAttrNames('mms2_dfg_123', /SHOW)
+
 CATDESC
 DEPEND_0
 FIELDNAM
