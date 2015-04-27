@@ -1,4 +1,5 @@
 * [CDF Home](https://github.com/argallmr/CDF/wiki)
+* [File Browser](https://github.com/argallmr/CDF/wiki/Browser)
 * [View Metadata](https://github.com/argallmr/CDF/wiki/ViewMetadata)
   * [File Metadata](https://github.com/argallmr/CDF/wiki/FileMetadata)
   * [Variable Metadata](https://github.com/argallmr/CDF/wiki/VariableMetadata)
