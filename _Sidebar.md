@@ -7,3 +7,4 @@
   * [Variable Metadata](https://github.com/argallmr/CDF/wiki/VariableMetadata)
   * [Global Attribute Metadata](https://github.com/argallmr/CDF/wiki/GlobalAttributeMetadata)
   * [Variable Attribute Metadata](https://github.com/argallmr/CDF/wiki/VariableAttributeMetadata)
+* [Read Variable Data](https://github.com/argallmr/CDF/wiki/ReadVarData)
