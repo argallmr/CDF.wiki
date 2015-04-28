@@ -6,4 +6,5 @@ The sections that follow demonstrate how to view file contents. Check other exam
 
 * [File Metadta](https://github.com/argallmr/CDF/wiki/FileMetadata)
 * [Variable Metadata](https://github.com/argallmr/CDF/wiki/VariableMetadata)
-* [Attribute Metadata](https://github.com/argallmr/CDF/wiki/AttributeMetadata)
+* [Global Attribute Metadata](https://github.com/argallmr/CDF/wiki/GlobalAttributeMetadata)
+* [Variable Attribute Metadata](https://github.com/argallmr/CDF/wiki/VariableAttributeMetadata)
