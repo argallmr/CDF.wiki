@@ -59,12 +59,21 @@ IDL> print, MrCDF_Epoch_Encode([depend_0[0], depend_0[-1]])
 
 ## Specify Bounds
 
-The `Read` method also accepts the same `COUNT`, `INTERVAL`, `OFFSET`, `REC_START`, and `REC_INTERVAL` keywords as IDL's `cdf_varput` procedure. As a short-cut, we can specify subset of data to read in a similar manner you would create a subarray from an array -- by using the array bounds `[start:stop:stride]`. Let's read all components ('*'), but only every 100th record ([0:*:100]).
+The `Read` method also accepts the same `COUNT`, `INTERVAL`, `OFFSET`, `REC_START`, and `REC_INTERVAL` keywords as IDL's `cdf_varput` procedure. As a short-cut, we can specify subset of data to read in a similar manner you would create a subarray from an array -- by using the array bounds `[start:stop:stride]`. Let's read the x- and z-components, and only every 1000th record.
 
 ```
 ;Specify the array bounds
-bounds = '[*, 0:*:100]'
+bounds = '[0:2:2, 0:*:1000]'
 
 ;Read the data
 data = oDFG -> Read(varname, DEPEND_0=depend_0, BOUNDS=bounds)
 
+IDL> help, data, depend_0
+DATA            FLOAT     = Array[2, 11060]
+DEPEND_0        LONG64    = Array[1, 11060]
+
+;Show the new time spacing
+IDL> print, MrCDF_Epoch_Encode(depend_0[0:1])
+17-Mar-2015 00:00:00.561147132
+17-Mar-2015 00:00:08.373718132
+```
