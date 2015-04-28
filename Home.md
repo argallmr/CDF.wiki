@@ -10,7 +10,7 @@ This repo contains routines for working with Common Data Format files. Read and 
 
 ## Complete Example
 
-For a complete, working example of how to write, read, and copy CDF variable data, see `MrCDF_File_Example.pro`.
+For a complete, working example of how to write, read, and copy CDF variable data, see `MrCDF_File_Examples.pro`.
 
 ## Source and Documentation
 
