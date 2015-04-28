@@ -8,9 +8,13 @@ This repo contains routines for working with Common Data Format files. Read and 
 * Browsing
 * Plotting
 
-# Complete Example
+## Complete Example
 
 For a complete, working example of how to write, read, and copy CDF variable data, see `MrCDF_File_Example.pro`.
+
+## Source and Documentation
+
+To obtain a complete distribution of files, feel free to visit [my webpage](https://sites.google.com/site/argallmst/programming/mrcdf) and download a zip file. [Documentation](https://googledrive.com/host/0B3uk-b_jdSjwVXJKWno5R0pZb3M/) is also available online.
 
 # Information about CDF Files
 
