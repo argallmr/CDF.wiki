@@ -1,6 +1,6 @@
 # CDF File Browser
 
-The CDF file browser can be used to explore the contents of a CDF file.
+The CDF file browser can be used to explore the contents of a CDF file and import data into IDL.
 
 ## Browsing Contents
 
