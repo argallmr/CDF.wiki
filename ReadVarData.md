@@ -59,7 +59,15 @@ IDL> print, MrCDF_Epoch_Encode([depend_0[0], depend_0[-1]])
 
 ## Specify Bounds
 
-The `Read` method also accepts the same `COUNT`, `INTERVAL`, `OFFSET`, `REC_START`, and `REC_INTERVAL` keywords as IDL's `cdf_varput` procedure. As a short-cut, we can specify subset of data to read in a similar manner you would create a subarray from an array -- by using the array bounds `[start:stop:stride]`. Let's read the x- and z-components, and only every 1000th record.
+In IDL, array access is performed by specifying `[start:stop:stride]`
+
+```
+array = findgen(10)
+print, array[0:9:2]
+      0.00000      2.00000      4.00000      6.00000      8.00000
+```
+
+We can read data from CDFs in a similar manner by specifying `REC_START`, `REC_COUNT` and `REC_INTERVAL` (for the record-varying dimension) or `OFFSET`, `COUNT` and `INTERVAL` (for depend-dimensions) keywords. As a shortcut, however, we can use the `BOUNDS` keyword, which takes a string of the form `'[start:stop:stride]'`. It will read data form a CDF as if you were accessing a data array directly in IDL. As an example, let's read every 1000th record of the x- and z-components of the , and only every 1000th record.
 
 ```
 ;Specify the array bounds
