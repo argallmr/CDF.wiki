@@ -9,3 +9,4 @@
   * [Variable Attribute Metadata](https://github.com/argallmr/CDF/wiki/VariableAttributeMetadata)
 * [Read Variable Data](https://github.com/argallmr/CDF/wiki/ReadVarData)
 * [File to Structure](https://github.com/argallmr/CDF/wiki/FileStructure)
+* [Create CDF File](https://github.com/argallmr/CDF/wiki/Write-Example)
